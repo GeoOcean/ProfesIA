@@ -227,3 +227,9 @@ ejemplos/**/viga.png
 
 # Original PowerPoint sources (~300 MB), kept locally only
 slides-fer/*.pptx
+
+# Archivos de bloqueo de Word/Excel (se crean mientras el documento está abierto)
+~$*
+
+# Figuras que generan los scripts de ejemplo
+ejemplos/figuras/

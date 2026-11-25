@@ -14,10 +14,10 @@ de VS Code con la extensión **Live Preview** (clic derecho → *Show Preview*).
   botón de arriba a la derecha para modo claro / oscuro / automático.
 - `index.html#8` abre directamente la diapositiva 8; los temas del resumen
   (diapositiva 2) enlazan al anexo.
-- Diapositiva 8, «La viga, en directo»: arrastra la carga sobre la viga o usa
+- Diapositiva 14, «La viga, en directo»: arrastra la carga sobre la viga o usa
   los deslizadores. Lee `data/viga_datos.js`, que escribe
   `ejemplos/viga_interactiva.ipynb`.
-- Clic en una foto para ampliarla; clic en el aviso del notebook (diapositiva 16)
+- Clic en una foto para ampliarla; clic en el aviso del notebook (diapositiva 21)
   para ver el `.ipynb` por dentro.
 - Los bloques de comandos tienen botón «Copiar»; la lista de comprobación se
   recuerda en el navegador de cada asistente.
@@ -26,18 +26,16 @@ de VS Code con la extensión **Live Preview** (clic derecho → *Show Preview*).
 
 | #     | Contenido                                                                                                         |
 | ----- | ----------------------------------------------------------------------------------------------------------------- |
-| 1     | Portada (tercer día)                                                                                              |
-| 2     | Resumen: día 1 (7 pasos) y día 2 (enlaces al anexo)                                                               |
-| 3     | Ruegos y preguntas (a ver si el profesorado tiene dudas)                                                          |
-| 4     | ¿Por qué VS Code y no la web? Chat en la web frente a IA en VS Code                                               |
-| 5     | Esta presentación es un archivo de texto: Live Preview y editarla con IA                                          |
-| 6     | Un cálculo, cuatro archivos: librería → notebook → datos → presentación                                           |
-| 7     | `vigas.py` y `viga_interactiva.ipynb`                                                                             |
-| 8     | La viga, en directo (interactiva)                                                                                 |
-| 9     | Retos para pedirle a la IA                                                                                        |
-| 10    | Lista de comprobación y enlaces                                                                                   |
-| 11    | Anexo: repaso del día 2                                                                                           |
-| 12–21 | Día 2: quién es quién, mapa, VS Code, extensiones, archivos, Miniforge, entorno, ejecutar, depurar, IA en VS Code |
+| 1     | Portada (cuarto día)                                                                                              |
+| 2     | Resumen: días 1, 2 y 3 (enlaces al anexo)                                                                         |
+| 3     | La práctica: carpeta `practicas/`, los dos enunciados y los pasos                                                 |
+| 4     | Mismo enunciado, dos notebooks: Copilot frente a Claude                                                           |
+| 5     | Copilot: los tres errores que hay que revisar                                                                     |
+| 6     | Claude: lo que sobra y lo que vale oro                                                                            |
+| 7     | Tu turno: prompts para arreglar, preguntar y frenar                                                               |
+| 8     | Lista de comprobación y enlaces                                                                                   |
+| 9–15  | Anexo, día 3: por qué VS Code, presentación como texto, librería → notebook → datos, viga en directo (14), retos  |
+| 16–26 | Anexo, día 2: quién es quién, mapa, VS Code, extensiones, archivos, Miniforge, entorno, ejecutar, depurar, IA     |
 
 ## La viga en directo
 
@@ -56,11 +54,12 @@ Si falta, la diapositiva pide ejecutar el notebook.
 
 | Qué                                                                         | Dónde                                                              |
 | --------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| Versiones de los modelos (GPT-6, Claude 5.5, Gemini 3.5), a octubre de 2026 | diapositivas 12 y 13 de `index.html`                               |
-| Copilot Student para docentes (200 créditos de IA al mes, octubre de 2026)  | diapositivas 10, 13 y 21                                           |
-| Números del ejemplo (22.1 mm; 22 m con el error)                            | diapositivas 2, 4, 7, 10, 14, 19, 20; salen de `ejemplos/`         |
+| Versiones de los modelos (GPT-6, Claude 5.5, Gemini 3.5), a octubre de 2026 | diapositivas 17 y 18 de `index.html`                               |
+| Copilot Student para docentes (200 créditos de IA al mes, octubre de 2026)  | diapositivas 8, 18 y 26                                            |
+| Números del ejemplo (22.1 mm; 22 m con el error)                            | diapositivas 2, 8, 10, 13, 19, 24, 25; salen de `ejemplos/`        |
+| Cifras de las prácticas (celdas, MB, b = 6, 65 535 filas, 54 %)             | diapositivas 4–6; salen de los notebooks de `practicas/`           |
 | Perfil de la viga en directo (IPE 200)                                      | `PERFIL` en `ejemplos/viga_interactiva.ipynb`; vuelve a ejecutarlo |
-| Números de diapositiva de los enlaces del resumen                           | diapositiva 2 (`href="#12"`…)                                      |
+| Números de diapositiva de los enlaces del resumen                           | diapositiva 2 (`href="#17"`…)                                      |
 
 ## Créditos de imágenes
 

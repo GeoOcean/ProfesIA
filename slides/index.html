@@ -28,11 +28,11 @@
         <span class="divider"></span>
         <img src="assets/logos/geoocean.png" alt="GeoOcean" />
       </div>
-      <p class="kicker">Formación para el profesorado &middot; ProfesIA &middot; Tercer día</p>
+      <p class="kicker">Formación para el profesorado &middot; ProfesIA &middot; Cuarto día</p>
       <h1>La IA en tu ordenador: de ChatGPT a VS Code</h1>
       <div class="divider-bar"></div>
-      <h2>Hoy, la utilidad real: por qué trabajar con la IA dentro de VS Code y no en una pestaña del navegador. Una
-        librería, un notebook y esta misma presentación, conectados.</h2>
+      <h2>Hoy, una práctica de verdad: el mismo enunciado, resuelto por dos IAs. Una se queda corta y otra se pasa;
+        aprender a revisar las dos es el objetivo.</h2>
       <div class="title-meta">
         <div><strong>Javier Tausía Hoyal</strong>GeoOcean &middot; javier.tausia@unican.es</div>
         <div><strong>Taller práctico</strong>Abre en VS Code la carpeta <code>ProfesIA</code> entera</div>
@@ -41,48 +41,351 @@
 
     <!-- ============================================================ 2 -->
     <section class="slide">
-      <p class="kicker">Tercer día &middot; De dónde partimos</p>
+      <p class="kicker">Cuarto día &middot; De dónde partimos</p>
       <h1>Lo que ya sabemos hacer</h1>
-      <h2>Dos días, dos objetivos cumplidos: el ordenador listo y la IA trabajando dentro de VS Code. Pulsa un tema
-        para repasarlo en el anexo.</h2>
-      <div class="body cols-2">
+      <h2>Tres días: el ordenador listo, la IA dentro de VS Code y una figura convertida en material de clase. Pulsa
+        un tema para repasarlo en el anexo.</h2>
+      <div class="body cols-3">
         <div class="card green">
           <h3><span class="pill">Día 1</span>&nbsp; El ordenador, listo</h3>
           <ol class="steps">
-            <li><strong>Cuenta de GitHub</strong> con el correo de unican.</li>
-            <li><strong>Miniforge</strong> instalado: Python y <code>conda</code>.</li>
-            <li><strong>Entorno aislado</strong>: <code>conda create -n profesia python=3.12</code></li>
-            <li><strong>VS Code</strong> instalado.</li>
-            <li><strong>Abrir una carpeta</strong> con VS Code.</li>
-            <li><strong>Extensión de Python</strong> instalada.</li>
-            <li><strong>Entorno seleccionado</strong>: <code>3.12 ('profesia')</code> abajo a la derecha.</li>
+            <li><strong>GitHub</strong> con el correo de unican.</li>
+            <li><strong>Miniforge</strong>: Python y <code>conda</code>.</li>
+            <li>Entorno <strong><code>profesia</code></strong>.</li>
+            <li><strong>VS Code</strong> y su extensión de Python.</li>
+            <li>Abrir una <strong>carpeta</strong> y elegir el entorno.</li>
           </ol>
         </div>
         <div class="card green">
           <h3><span class="pill">Día 2</span>&nbsp; Entender y ejecutar</h3>
           <ul class="recap-links">
-            <li><a href="#12">Quién es quién: OpenAI, Anthropic, Google, Microsoft</a></li>
-            <li><a href="#13">El mapa: empresa → modelo → chat → extensión</a></li>
-            <li><a href="#14">Qué es VS Code y sus extensiones</a></li>
-            <li><a href="#16">Archivos de texto y binarios (un <code>.ipynb</code> es texto)</a></li>
-            <li><a href="#18">Añadir librerías al entorno <code>profesia</code></a></li>
-            <li><a href="#19">Ejecutar <code>viga.py</code> y <code>viga.ipynb</code>: 22.1 mm</a></li>
-            <li><a href="#20">Depurar <code>viga_con_error.py</code> con <kbd>F5</kbd></a></li>
-            <li><a href="#21">Pedirle cosas a la IA dentro de VS Code</a></li>
+            <li><a href="#17">Quién es quién en la IA</a></li>
+            <li><a href="#18">Empresa → modelo → chat → extensión</a></li>
+            <li><a href="#19">VS Code y sus extensiones</a></li>
+            <li><a href="#21">Un <code>.ipynb</code> es texto</a></li>
+            <li><a href="#24">Ejecutar la viga: 22.1 mm</a></li>
+            <li><a href="#25">Depurar con <kbd>F5</kbd></a></li>
+            <li><a href="#26">Pedirle cosas a la IA</a></li>
+          </ul>
+        </div>
+        <div class="card green">
+          <h3><span class="pill">Día 3</span>&nbsp; De la figura a la clase</h3>
+          <p><strong>La práctica:</strong> el PNG estático de <code>viga.py</code>, convertido por la IA en una
+            <strong>diapositiva animada</strong> para clase: carga, longitud, perfil y material con deslizadores, y los
+            22.1 mm de referencia para comparar.</p>
+          <p class="muted" style="margin-top:0.5rem">La idea para la docencia: que el alumno <em>vea</em> qué pasa al
+            cambiar cada dato, en vez de mirar una figura fija.</p>
+          <ul class="recap-links" style="margin-top:0.5rem">
+            <li><a href="#10">¿Por qué VS Code y no la web?</a></li>
+            <li><a href="#12">Librería → notebook → diapositiva</a></li>
+            <li><a href="#14">La viga, en directo</a></li>
           </ul>
         </div>
       </div>
       <div class="callout red" style="margin-top:1.3rem">
-        <span class="big">❓</span>
-        <span><strong>Hoy, día 3:</strong> ¿por qué todo esto y no simplemente la web de ChatGPT? Lo vemos con un
-          ejemplo de verdad: una viga que se dobla <em>dentro de esta presentación</em>, con datos que calcula
-          Python.</span>
+        <span class="big">🧪</span>
+        <span><strong>Hoy, día 4:</strong> dejamos la viga. Dos prácticas de la Escuela, una ecuación diferencial y
+          datos reales de sensores, y una pregunta: <em>¿me puedo fiar del notebook que me hace la IA?</em></span>
+      </div>
+    </section>
+
+    <!-- ============================================================ 3 -->
+    <section class="slide">
+      <p class="kicker">Hoy &middot; La práctica</p>
+      <h1>Dos enunciados, en la carpeta practicas</h1>
+      <h2>El enunciado ya es el prompt: se pega tal cual en el chat. Cada práctica está resuelta dos veces, con
+        Copilot y con Claude, para comparar.</h2>
+      <div class="body cols-2">
+        <div>
+          <div class="peek tree">
+            <div class="ph">ProfesIA/practicas</div>
+            <pre>practicas/
+├── <b>README.md</b>                    <i>los enunciados</i>
+├── Practica Profesia.docx
+├── datos de 2013-04-…xls        <i>sensores, cada 30 s</i>
+├── <b>ODE2_Copilot.ipynb</b>           <i>1 · sencillo</i>
+├── <b>ODE2_CLAUDE.ipynb</b>            <i>1 · se pasa</i>
+├── <b>AnalisisDatos_Copilot.ipynb</b>  <i>2 · sencillo</i>
+└── <b>AnalisisDatos_CLAUDE.ipynb</b>   <i>2 · se pasa</i></pre>
+          </div>
+          <div class="cols-2" style="margin-top:1rem;gap:1rem">
+            <div class="card green">
+              <h3><span class="pill">1</span>&nbsp; Ecuación diferencial</h3>
+              <p>y″ + 4y − 3 = 4 cos(2πt/10), y(0) = 2. Resolver, parametrizar con (a, b, c, d, e) y un
+                <strong>dashboard</strong> con sliders.</p>
+            </div>
+            <div class="card green">
+              <h3><span class="pill">2</span>&nbsp; Sensores de un edificio</h3>
+              <p>Temperatura, humedad, viento y fisuras (prof. Lombillo). Leer, <strong>promediar por
+                  horas</strong>, scatter 3D y polar del viento.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <ol class="steps">
+            <li>Abre <code>practicas/README.md</code> y míralo con <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>.
+              Copia un enunciado.</li>
+            <li>En el chat de Copilot, modo <strong>Agente</strong>: <em>«Crea
+                <code>practicas/mi_ODE.ipynb</code>: [enunciado]»</em>.</li>
+            <li>Elige el kernel <code>profesia</code> y pulsa <strong>Restart</strong> →
+              <strong>Run All</strong>. ¿Llega hasta el final?</li>
+            <li>Compara con los dos notebooks que ya hay. ¿En qué se parece el tuyo?</li>
+          </ol>
+          <div class="callout" style="margin-top:1rem">
+            <span class="big">📦</span>
+            <span>Si falta alguna librería: <code>conda install -n profesia -c conda-forge xlrd plotly
+                ipywidgets</code></span>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ============================================================ 4 -->
     <section class="slide">
-      <p class="kicker">Hoy &middot; La pregunta</p>
+      <p class="kicker">Hoy &middot; El mismo prompt</p>
+      <h1>Mismo enunciado, dos notebooks muy distintos</h1>
+      <h2>El modelo decide cuánto hacer. Copilot hace lo justo; Claude hace eso y todo lo que se le ocurre por el
+        camino.</h2>
+      <div class="body">
+        <table class="map compare">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Copilot <small>lo que haremos en clase</small></th>
+              <th class="vsc-col">Claude <small>«se ha venido arriba»</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Celdas</td>
+              <td>ODE: 4 &middot; Datos: 8. <strong>Ninguna de texto</strong>.</td>
+              <td class="vsc-col">ODE: 14 &middot; Datos: 27. <strong>La mitad, explicación</strong>.</td>
+            </tr>
+            <tr>
+              <td>Peso del archivo</td>
+              <td>130 kB y 1.7 MB</td>
+              <td class="vsc-col">0.9 MB y <strong>10 MB</strong> (gráficos interactivos dentro)</td>
+            </tr>
+            <tr>
+              <td>Gráficos</td>
+              <td>Matplotlib, estáticos; ejes con el nombre crudo (<code>VEL_01</code>)</td>
+              <td class="vsc-col">Plotly, con zoom; nombres y unidades</td>
+            </tr>
+            <tr>
+              <td><strong>Restart → Run All</strong></td>
+              <td>❌ Falla: celdas ejecutadas fuera de orden</td>
+              <td class="vsc-col">✅ De principio a fin</td>
+            </tr>
+            <tr>
+              <td>Lo que no pediste</td>
+              <td>Nada</td>
+              <td class="vsc-col">Solución analítica, cobertura mínima, CSV, mapa de huecos…</td>
+            </tr>
+            <tr>
+              <td>Tiempo para entenderlo</td>
+              <td>5 minutos</td>
+              <td class="vsc-col">Una tarde</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout">
+          <span class="big">⚖️</span>
+          <span><strong>Ninguno es «el bueno».</strong> El corto se lee pero esconde errores; el largo acierta pero
+            hay que encontrar lo importante entre mucho ruido.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 5 -->
+    <section class="slide">
+      <p class="kicker">Hoy &middot; El notebook sencillo</p>
+      <h1>Copilot: corto, claro… y hay que revisarlo</h1>
+      <h2>Es lo que haría un profesor con prisa, y se entiende a la primera. Pero tiene tres errores que no se ven en
+        los gráficos.</h2>
+      <div class="body cols-3">
+        <div class="card red">
+          <h3><span class="pill red">1</span>&nbsp; No arranca de cero</h3>
+          <p>Las celdas se ejecutaron en orden [5, 2, 6, 9…] y una guarda
+            <code>NameError: name 'df' is not defined</code>.</p>
+          <p>En la ODE, la primera celda usa <code>np</code> y <code>plt</code> sin importarlos: funcionaba
+            porque estaban cargados de antes.</p>
+        </div>
+        <div class="card red">
+          <h3><span class="pill red">2</span>&nbsp; Un número cambiado</h3>
+          <p>El enunciado dice <strong>b = 3</strong>. El problema parametrizado y el dashboard arrancan con
+            <strong>b = 6</strong>.</p>
+          <p>Nadie lo pidió, y la curva «parece» correcta: solo sube el equilibrio, de 0.75 a 1.5.</p>
+        </div>
+        <div class="card red">
+          <h3><span class="pill red">3</span>&nbsp; La media del viento</h3>
+          <p>Promedia la dirección como un número normal: la media de 350° y 10° le sale
+            <strong>180° (sur)</strong>, cuando es 0° (norte).</p>
+          <p>En estos datos, el 54 % de las horas se desvían más de 30°. El gráfico polar sale bonito… y mal.</p>
+        </div>
+      </div>
+      <div class="cols-2" style="margin-top:1.2rem">
+        <div class="callout">
+          <span class="big">🔁</span>
+          <span><strong>Restart → Run All</strong> antes de dar un notebook por bueno. Siempre.</span>
+        </div>
+        <div class="callout red">
+          <span class="big">📐</span>
+          <span>Comprueba <strong>un número a mano</strong>: el equilibrio b/a, una media, un máximo.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 6 -->
+    <section class="slide">
+      <p class="kicker">Hoy &middot; El notebook que se pasa</p>
+      <h1>Claude: se vuelve un poco loco… con mucha información útil</h1>
+      <h2>Si le dejas, convierte una práctica en un informe técnico. Sobra la mitad, pero la otra mitad son cosas que
+        un experto te diría y tú no habías preguntado.</h2>
+      <div class="body cols-2">
+        <div class="card red">
+          <h3><span class="pill red">Sobra</span>&nbsp; Lo que nadie pidió</h3>
+          <ul class="points">
+            <li><strong>27 celdas y 10 MB</strong>: seis veces el de Copilot, y GitHub lo sufre.</li>
+            <li>Un bloque solo para comprobar que las librerías están instaladas.</li>
+            <li>Exportar a CSV «con coma decimal, para Excel en español».</li>
+            <li>Mapa de calor de la cobertura por día y hora, paleta y fuente propias.</li>
+            <li>Un resumen del sistema bajo el dashboard que hay que aprender a leer.</li>
+          </ul>
+        </div>
+        <div class="card green">
+          <h3><span class="pill">Vale oro</span>&nbsp; Lo que tú no habías visto</h3>
+          <ul class="points">
+            <li><strong>El Excel está cortado</strong>: 65 535 filas, el límite de un <code>.xls</code>. Los datos
+              acaban el 23/04 a las 18:08, aunque el nombre diga «hasta el 30».</li>
+            <li>Dirección del viento con <strong>media vectorial</strong>, y mide el error de la aritmética.</li>
+            <li>Descarta las horas con menos del 75 % de lecturas.</li>
+            <li>Comprueba la ODE con la <strong>solución exacta</strong>: error de 4.6·10⁻¹⁰.</li>
+            <li>Avisa de <strong>resonancia</strong> en el dashboard (d = 2π/√a).</li>
+            <li>Deduce qué sensor es el exterior por el ciclo del sol, y lo marca «por confirmar».</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:1.2rem">
+        <span class="big">🎓</span>
+        <span>Léelo como el informe de un becario <strong>muy</strong> entusiasta: no lo entregues tal cual; quédate
+          con los avisos y pásaselos a tu versión sencilla.</span>
+      </div>
+    </section>
+
+    <!-- ============================================================ 7 -->
+    <section class="slide">
+      <p class="kicker">Hoy &middot; Tu turno</p>
+      <h1>Lo mejor de los dos</h1>
+      <h2>Un notebook corto que tú entiendas, con los avisos importantes dentro. Se consigue pidiendo, no copiando.
+      </h2>
+      <div class="body cols-2 retos">
+        <div class="prompt">
+          <span class="tag">1 &middot; Arreglar el sencillo</span>
+          «Revisa <code>ODE2_Copilot.ipynb</code>: que funcione con Restart → Run All y que el caso base use
+          b = 3, como dice el enunciado.»
+          <span class="then">Después, Restart → Run All tú.</span>
+        </div>
+        <div class="prompt">
+          <span class="tag">2 &middot; Preguntar antes de aceptar</span>
+          «¿Cómo has promediado la dirección del viento? ¿Es correcto para ángulos? ¿Y cuántos días de datos hay de
+          verdad?»
+          <span class="then">Una buena pregunta vale más que un prompt largo.</span>
+        </div>
+        <div class="prompt">
+          <span class="tag">3 &middot; Frenar al entusiasta</span>
+          «Hazlo con el mínimo de celdas, sin nada que no pida. Al final, dime en una lista qué has dejado fuera y
+          por qué.»
+          <span class="then">Te quedas con los avisos, no con el ruido.</span>
+        </div>
+        <div class="prompt">
+          <span class="tag">4 &middot; Tu asignatura</span>
+          «Con este enunciado de [mi práctica] y estos datos, haz un notebook para mis alumnos, con una celda de texto
+          antes de cada paso.»
+          <span class="then">Pásaselo después a la otra IA para que lo revise.</span>
+        </div>
+      </div>
+      <div class="cols-3" style="margin-top:1.2rem">
+        <div class="callout"><span class="big">🔁</span><span><strong>Restart → Run All</strong> antes de
+            fiarte.</span></div>
+        <div class="callout"><span class="big">❓</span><span><strong>Pregúntale qué ha supuesto</strong>: unidades,
+            sensores, datos.</span></div>
+        <div class="callout red"><span class="big">✂️</span><span><strong>Pide menos</strong> si te
+            ahoga.</span></div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 8 -->
+    <section class="slide">
+      <p class="kicker">Para casa</p>
+      <h1>Lista de comprobación</h1>
+      <h2>Lo de los días anteriores y lo de hoy. Si puedes marcar todo, sabes pedirle un notebook a la IA y
+        revisarlo.</h2>
+      <div class="body cols-2">
+        <div>
+          <h3 class="os-head">Días 1 y 2</h3>
+          <ul class="checklist">
+            <li><label><input type="checkbox" /><span>Entorno <code>profesia</code> con las librerías del
+                  curso</span></label></li>
+            <li><label><input type="checkbox" /><span><code>viga.py</code> ejecutado: «Flecha máxima: 22.1
+                  mm»</span></label></li>
+            <li><label><input type="checkbox" /><span>Error de <code>viga_con_error.py</code> encontrado con el
+                  depurador</span></label></li>
+            <li><label><input type="checkbox" /><span>Extensión de IA instalada y con la sesión
+                  iniciada</span></label></li>
+          </ul>
+          <h3 class="os-head" style="margin-top:1.1rem">Día 3</h3>
+          <ul class="checklist">
+            <li><label><input type="checkbox" /><span>Material actualizado (ZIP nuevo de GitHub) y la carpeta
+                  <code>ProfesIA</code> abierta entera</span></label></li>
+            <li><label><input type="checkbox" /><span>La presentación vista dentro de VS Code con <strong>Live
+                    Preview</strong></span></label></li>
+            <li><label><input type="checkbox" /><span><code>viga_interactiva.ipynb</code> ejecutado y los
+                  deslizadores funcionando</span></label></li>
+            <li><label><input type="checkbox" /><span>Exportado con <code>"IPE 300"</code> y la diapositiva 14 lo
+                  muestra</span></label></li>
+            <li><label><input type="checkbox" /><span>Un reto pedido a la IA, revisado y
+                  comprobado</span></label></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="os-head">Día 4</h3>
+          <ul class="checklist">
+            <li><label><input type="checkbox" /><span>Material actualizado y la carpeta <code>practicas</code> a la
+                  vista</span></label></li>
+            <li><label><input type="checkbox" /><span>Un notebook tuyo, hecho con la IA a partir de un
+                  enunciado</span></label></li>
+            <li><label><input type="checkbox" /><span>Restart → Run All sin errores</span></label></li>
+            <li><label><input type="checkbox" /><span>Uno de los tres errores de Copilot encontrado en tu
+                  notebook… o comprobado que no está</span></label></li>
+            <li><label><input type="checkbox" /><span>Un aviso de Claude llevado a tu versión sencilla</span></label>
+            </li>
+          </ul>
+          <div class="links" style="margin-top:1rem">
+            <a href="https://github.com/GeoOcean/ProfesIA" target="_blank" rel="noopener"><span
+                class="logo logo-github"></span><span>github.com/GeoOcean/ProfesIA<small>Esta presentación, los
+                  ejemplos y las prácticas</small></span></a>
+            <a href="https://docs.github.com/es/copilot/how-tos/manage-your-account/get-free-access-to-copilot-pro"
+              target="_blank" rel="noopener"><span class="logo logo-copilot"></span><span>Copilot gratis para
+                docentes<small>GitHub Education · 200 créditos de IA al mes</small></span></a>
+            <p class="muted" style="margin-top:0.6rem">¿Dudas? <strong>tausiaj@unican.es</strong> &middot; GeoOcean
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 9 -->
+    <section class="slide section-slide">
+      <p class="kicker">Anexo</p>
+      <h1>Repaso del día 3</h1>
+      <div class="divider-bar"></div>
+      <h2>La práctica: animar la figura de <code>viga.py</code> para usarla en clase. Y por el camino, por qué la IA
+        dentro de VS Code y no en la web, y cómo se conectan librería, notebook y diapositiva.</h2>
+    </section>
+
+    <!-- ============================================================ 10 -->
+    <section class="slide">
+      <p class="kicker">Anexo &middot; Día 3 &middot; La pregunta</p>
       <h1>¿Por qué VS Code, si ya tengo ChatGPT en el navegador?</h1>
       <h2>El modelo es el mismo. Lo que cambia es <strong>dónde trabaja</strong>: en una pestaña aislada o dentro de
         tu carpeta, con tus archivos y tu Python.</h2>
@@ -131,9 +434,9 @@
       </div>
     </section>
 
-    <!-- ============================================================ 5 -->
+    <!-- ============================================================ 11 -->
     <section class="slide">
-      <p class="kicker">Hoy &middot; 1 de 4 &middot; Lo que ves también es código</p>
+      <p class="kicker">Anexo &middot; Día 3 &middot; 1 de 4 &middot; Lo que ves también es código</p>
       <h1>Esta presentación es un archivo de texto</h1>
       <h2>No está hecha con PowerPoint: son unos pocos archivos de texto que la IA escribió conmigo en VS Code.
         Se pueden leer, cambiar y guardar en GitHub como cualquier código.</h2>
@@ -176,9 +479,9 @@
       </div>
     </section>
 
-    <!-- ============================================================ 6 -->
+    <!-- ============================================================ 12 -->
     <section class="slide">
-      <p class="kicker">Hoy &middot; 2 de 4 &middot; Un ejemplo potente</p>
+      <p class="kicker">Anexo &middot; Día 3 &middot; 2 de 4 &middot; Un ejemplo potente</p>
       <h1>Un cálculo, cuatro archivos</h1>
       <h2>La viga de siempre, organizada como un proyecto de verdad. Cada archivo hace una sola cosa, y la IA puede
         trabajar con todos a la vez porque los ve todos.</h2>
@@ -219,9 +522,9 @@
       </div>
     </section>
 
-    <!-- ============================================================ 7 -->
+    <!-- ============================================================ 13 -->
     <section class="slide">
-      <p class="kicker">Hoy &middot; 3 de 4 &middot; Librería y notebook</p>
+      <p class="kicker">Anexo &middot; Día 3 &middot; 3 de 4 &middot; Librería y notebook</p>
       <h1>Escribir la física una vez, usarla en todas partes</h1>
       <h2>La librería guarda las fórmulas. El notebook las usa, las convierte en una mini interfaz y le pasa los
         resultados a la presentación.</h2>
@@ -265,9 +568,9 @@
       </div>
     </section>
 
-    <!-- ============================================================ 8 -->
+    <!-- ============================================================ 14 -->
     <section class="slide viga-slide">
-      <p class="kicker">Hoy &middot; 4 de 4 &middot; Datos de Python, dibujados aquí</p>
+      <p class="kicker">Anexo &middot; Día 3 &middot; 4 de 4 &middot; Datos de Python, dibujados aquí</p>
       <h1>La viga, en directo</h1>
       <h2>Arrastra la carga sobre la viga. Se dobla más donde el momento flector es mayor y, si la tensión pasa del
         límite elástico, se pone roja.</h2>
@@ -302,9 +605,9 @@
       </div>
     </section>
 
-    <!-- ============================================================ 9 -->
+    <!-- ============================================================ 15 -->
     <section class="slide">
-      <p class="kicker">Hoy &middot; Tu turno</p>
+      <p class="kicker">Anexo &middot; Día 3 &middot; Retos</p>
       <h1>Retos para pedirle a la IA</h1>
       <h2>Con la carpeta <code>ProfesIA</code> abierta, prueba en el chat de tu extensión. Fíjate en
         <strong>cuántos archivos</strong> toca cada petición: eso es lo que no puede hacer la web.
@@ -343,61 +646,7 @@
       </div>
     </section>
 
-    <!-- ============================================================ 10 -->
-    <section class="slide">
-      <p class="kicker">Para casa</p>
-      <h1>Lista de comprobación</h1>
-      <h2>Lo de los días 1 y 2, y lo de hoy. Si puedes marcar todo, sabes usar la IA para hacer cosas que se
-        quedan.</h2>
-      <div class="body cols-2">
-        <div>
-          <h3 class="os-head">Días 1 y 2</h3>
-          <ul class="checklist">
-            <li><label><input type="checkbox" /><span>Entorno <code>profesia</code> con las librerías del
-                  curso</span></label></li>
-            <li><label><input type="checkbox" /><span><code>viga.py</code> ejecutado: «Flecha máxima: 22.1
-                  mm»</span></label></li>
-            <li><label><input type="checkbox" /><span>Error de <code>viga_con_error.py</code> encontrado con el
-                  depurador</span></label></li>
-            <li><label><input type="checkbox" /><span>Extensión de IA instalada y con la sesión
-                  iniciada</span></label></li>
-          </ul>
-          <h3 class="os-head" style="margin-top:1.1rem">Día 3</h3>
-          <ul class="checklist">
-            <li><label><input type="checkbox" /><span>Material actualizado (ZIP nuevo de GitHub) y la carpeta
-                  <code>ProfesIA</code> abierta entera</span></label></li>
-            <li><label><input type="checkbox" /><span>La presentación vista dentro de VS Code con <strong>Live
-                    Preview</strong></span></label></li>
-            <li><label><input type="checkbox" /><span><code>viga_interactiva.ipynb</code> ejecutado y los
-                  deslizadores funcionando</span></label></li>
-            <li><label><input type="checkbox" /><span>Exportado con <code>"IPE 300"</code> y la diapositiva 8 lo
-                  muestra</span></label></li>
-            <li><label><input type="checkbox" /><span>Un reto pedido a la IA, revisado y
-                  comprobado</span></label></li>
-          </ul>
-        </div>
-        <div class="links">
-          <a href="https://github.com/GeoOcean/ProfesIA" target="_blank" rel="noopener"><span
-              class="logo logo-github"></span><span>github.com/GeoOcean/ProfesIA<small>Esta presentación y los
-                ejemplos</small></span></a>
-          <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server" target="_blank"
-            rel="noopener"><img class="img-logo" src="assets/logos/vscode.png" alt="" /><span>Live
-              Preview<small>Ver páginas HTML dentro de VS Code</small></span></a>
-          <a href="https://code.visualstudio.com" target="_blank" rel="noopener"><img class="img-logo"
-              src="assets/logos/vscode.png" alt="" /><span>code.visualstudio.com<small>Descargar VS
-                Code</small></span></a>
-          <a href="https://github.com/conda-forge/miniforge" target="_blank" rel="noopener"><span
-              class="logo logo-conda"></span><span>github.com/conda-forge/miniforge<small>Descargar
-                Miniforge</small></span></a>
-          <a href="https://docs.github.com/es/copilot/how-tos/manage-your-account/get-free-access-to-copilot-pro"
-            target="_blank" rel="noopener"><span class="logo logo-copilot"></span><span>Copilot gratis para
-              docentes<small>GitHub Education · 200 créditos de IA al mes</small></span></a>
-          <p class="muted" style="margin-top:0.6rem">¿Dudas? <strong>tausiaj@unican.es</strong> &middot; GeoOcean</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================ 11 -->
+    <!-- ============================================================ 16 -->
     <section class="slide section-slide">
       <p class="kicker">Anexo</p>
       <h1>Repaso del día 2</h1>
@@ -406,7 +655,7 @@
         IA, VS Code, Miniforge, el entorno, ejecutar, depurar y pedirle cosas a la IA.</h2>
     </section>
 
-    <!-- ============================================================ 12 -->
+    <!-- ============================================================ 17 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; ¿Quién es quién?</p>
       <h1>Cuatro empresas, cuatro caras</h1>
@@ -473,7 +722,7 @@
           Microsoft</a>, CC BY-SA 4.0</p>
     </section>
 
-    <!-- ============================================================ 13 -->
+    <!-- ============================================================ 18 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; El mapa</p>
       <h1>Empresa, modelo, chat… y su versión para VS Code</h1>
@@ -544,7 +793,7 @@
       </div>
     </section>
 
-    <!-- ============================================================ 14 -->
+    <!-- ============================================================ 19 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; VS Code</p>
       <h1>¿Qué es VS Code?</h1>
@@ -599,7 +848,7 @@
         español: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> → «Configure Display Language».</p>
     </section>
 
-    <!-- ============================================================ 15 -->
+    <!-- ============================================================ 20 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Extensiones</p>
       <h1>Las extensiones le dan superpoderes</h1>
@@ -665,7 +914,7 @@
       </div>
     </section>
 
-    <!-- ============================================================ 16 -->
+    <!-- ============================================================ 21 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Los archivos</p>
       <h1>Archivos de texto y archivos binarios</h1>
@@ -734,7 +983,7 @@
       </template>
     </section>
 
-    <!-- ============================================================ 17 -->
+    <!-- ============================================================ 22 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Manos a la obra 1 de 4</p>
       <h1>Instalar Python con Miniforge</h1>
@@ -777,7 +1026,7 @@ bash Miniforge3-$(uname)-$(uname -m).sh</pre>
       </div>
     </section>
 
-    <!-- ============================================================ 18 -->
+    <!-- ============================================================ 23 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Manos a la obra 2 de 4</p>
       <h1>El entorno profesia, y decírselo a VS Code</h1>
@@ -821,7 +1070,7 @@ conda activate profesia</pre>
       </div>
     </section>
 
-    <!-- ============================================================ 19 -->
+    <!-- ============================================================ 24 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Manos a la obra 3 de 4</p>
       <h1>Ejecutar un script y un notebook</h1>
@@ -865,7 +1114,7 @@ print(<span class="s">f"Flecha máxima: {flecha.max()*1000:.1f} mm"</span>)</pre
       </div>
     </section>
 
-    <!-- ============================================================ 20 -->
+    <!-- ============================================================ 25 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Manos a la obra 4 de 4</p>
       <h1>Depurar: parar el programa y mirar dentro</h1>
@@ -904,7 +1153,7 @@ print(<span class="s">f"Flecha máxima: {flecha.max()*1000:.1f} mm"</span>)</pre
       </div>
     </section>
 
-    <!-- ============================================================ 21 -->
+    <!-- ============================================================ 26 -->
     <section class="slide">
       <p class="kicker">Anexo &middot; Día 2 &middot; Todo junto</p>
       <h1>Pedirle cosas a la IA dentro de VS Code</h1>

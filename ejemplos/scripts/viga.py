@@ -5,6 +5,8 @@
 Ejecutar con el botón ▶ de VS Code o en la terminal:  python scripts/viga.py
 """
 
+from pathlib import Path
+
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -24,5 +26,7 @@ plt.xlabel("x [m]")
 plt.ylabel("flecha [mm]")
 plt.title("Viga en voladizo: IPE 200, P = 10 kN")
 plt.grid(True)
-plt.savefig("viga.png", dpi=150)
+carpeta_figuras = Path(__file__).parent.parent / "figuras"
+carpeta_figuras.mkdir(exist_ok=True)
+plt.savefig(carpeta_figuras / "viga.png", dpi=150)
 plt.show()

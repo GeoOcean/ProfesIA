@@ -15,6 +15,7 @@ pasos) está en la presentación [`slides/`](slides/), que se va actualizando.
 | [`slides-fer/`](slides-fer/) | Presentación principal del proyecto ProfesIA (objetivos, bloques, niveles y proyectos). PDF. |
 | [`slides/`](slides/) | Presentación del taller práctico «La IA en tu ordenador: de ChatGPT a VS Code». Abre `slides/index.html` en el navegador. |
 | [`ejemplos/`](ejemplos/) | Todo lo práctico: notebooks y librerías en la raíz, scripts en `scripts/` y datos en `data/`. |
+| [`practicas/`](practicas/) | Prácticas del cuarto día: dos enunciados resueltos con Copilot y con Claude, para comparar. |
 | [`libros/`](libros/) | Bibliografía de apoyo. |
 | [`requirements.txt`](requirements.txt) | Librerías de Python del curso, para `conda` o `pip`. |
 
