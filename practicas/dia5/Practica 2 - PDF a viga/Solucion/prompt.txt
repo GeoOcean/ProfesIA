@@ -1,0 +1,4 @@
+﻿En el PDF adjunto, busca la Fig. 46d: viga simplemente apoyada con carga uniforme. Redibújala como viga.svg, con tres esquemas alineados en vertical: viga, diagrama de cortantes y diagrama de momentos. Conserva las formas y el sentido de los diagramas. Estilo moderno, texto editable y cada esquema en un grupo. Añade solo estas etiquetas: «Carga uniforme», «Cortante V» y «Momento M».
+
+AMPLIACIÓN (para quien acabe antes)
+Escribe viga_si.ipynb con matplotlib: recalcula la viga de la Fig. 46f en unidades SI, dibuja los tres esquemas a escala y exporta a SVG.

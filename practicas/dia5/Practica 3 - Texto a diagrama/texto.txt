@@ -1,0 +1,7 @@
+﻿El agua residual llega a una cámara con aliviadero, que vierte al río el exceso de caudal cuando llueve. El resto se bombea al pretratamiento, donde se retienen sólidos que van a vertedero. Después pasa por la decantación primaria, el reactor biológico y la decantación secundaria. El agua depurada se vierte al río, salvo una parte que se desinfecta con luz ultravioleta y se reutiliza.
+
+Los fangos primarios se tamizan y se espesan. Parte de los secundarios vuelve al reactor biológico y el exceso se espesa por flotación. Ambos se unen en la digestión anaerobia, a 35 °C. El fango digerido se almacena en un depósito, se deshidrata en centrífugas y se guarda en silos hasta su uso agrícola.
+
+El biogás de la digestión se acumula en gasómetros y alimenta unos motogeneradores, que producen electricidad para la planta. El calor de los motores calienta los digestores. Si hace falta, el biogás se quema en una antorcha.
+
+Resumen simplificado de la ficha de la EDAR de Logroño (Consorcio de Aguas de La Rioja).

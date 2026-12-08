@@ -1,0 +1,58 @@
+Actúa como ilustrador científico y programador de Python. Reproduce el
+dispositivo de las dos fotos adjuntas como figura de artículo científico:
+un dibujo técnico limpio, detallado y vectorial.
+
+- 20240530_103204.jpg: referencia principal (punto de vista, trípode, cilindro azul).
+- 02L1_29.JPG: referencia secundaria (cabezal, placa, conectores, abrazaderas).
+Es un Nortek Signature1000 (perfilador acústico) montado en un trípode.
+
+ARCHIVOS
+- Crea y ejecuta dispositivo.ipynb, que genere dispositivo.svg.
+
+GEOMETRÍA 3D (metros; z hacia arriba; fondo en z = 0; centro en x = y = 0)
+Solo es un dato real la altura del cabezal, 0.42 m. Lo demás son
+proporciones estimadas: ajústalas a las fotos y no las rotules.
+1. CABEZAL: cúpula negra baja, diámetro 0.23, de z = 0.36 a 0.42. Cinco
+   discos blancos: uno central horizontal y cuatro alrededor, cada 90°,
+   inclinados 25° hacia fuera. Deben verse como elipses sobre la cúpula.
+2. PLACA: disco metálico gris, diámetro 0.34, de z = 0.34 a 0.36, con canto
+   visible, tornillos hexagonales cerca del borde y otros junto al cabezal.
+3. CUERPO: cilindro negro vertical, diámetro 0.17, de z = 0.15 a 0.34, con
+   una etiqueta blanca sin texto y un triángulo amarillo sin símbolo. Dos
+   conectores cortos en la base.
+4. SOPORTE: barras verticales bajo la placa, alrededor del cuerpo, hasta un
+   anillo plano inferior, hueco en el centro, a z = 0.05.
+5. TRÍPODE: tres patas tubulares rectas, cada 120°. Cada una sale de la
+   placa (radio 0.15, z = 0.34), pasa por un vértice (radio 0.40, z = 0.13)
+   y sigue, más fina, hasta un pie en forma de disco (radio 0.55, z = 0).
+   Vértices: A a 180° (izquierda), B a -60° (delante, derecha) y C a 60°
+   (detrás, derecha).
+6. MARCO: tres tubos horizontales unen A, B y C en triángulo. Otro tubo
+   va de cada vértice hacia el soporte central, donde se vea en las fotos.
+7. CILINDRO AZUL: uno solo, horizontal y paralelo al lado B-C, por fuera.
+   Centro en x = 0.31, y = 0, z = 0.13; diámetro 0.20; largo 0.70; tapas
+   oscuras. Dos abrazaderas metálicas con tornillos lo sujetan al marco.
+8. CABLE: negro, sigue el tubo A-B sujeto con bridas y hace un bucle en B.
+
+NO DIBUJES algas, suciedad, óxido, cepillo, barco, personas ni agua turbia.
+
+VISTA
+- Proyección ortográfica; cámara a azimut -80° y elevación 35°.
+- Deben verse los tres pies, la parte superior del cabezal y la tapa
+  delantera del cilindro azul.
+- Quiero que las fontsize de los textos no tapen el dibujo
+
+CAMBIOS FINALES
+- Usa Matplotlib y NumPy. Exporta a SVG editable con
+  plt.rcParams["svg.fonttype"] = "none".
+- Conserva la altura geométrica del cabezal, pero no dibujes la cota ni
+  escribas «0.42 m».
+- Mantén los cinco discos del cabezal, pero no escribas «5 beams».
+- Sustituye los rótulos sobre el aparato por marcadores numerados en círculos
+  fuera de la silueta, con líneas guía, y una leyenda lateral en inglés:
+  1. Transducer head; 2. Mounting plate; 3. Instrument housing;
+  4. Tripod frame; 5. Foot; 6. External canister; 7. Clamp; 8. Cable.
+- Círculos de los marcadores: 4,8 mm de diámetro. Tipografía pequeña:
+  máximo 4 pt en la leyenda y 3,8 pt en los números.
+- Lienzo SVG de 180 × 136 mm. Centra la figura, deja márgenes y comprueba
+  que ningún elemento ni texto quede cortado.
