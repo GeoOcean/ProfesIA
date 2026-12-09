@@ -1,1 +1,5 @@
-﻿Convierte este texto en un diagrama de flujo en SVG y guárdalo como edar_logrono.svg. Usa tres bandas horizontales: agua, fangos y energía. Da un color a cada flujo: agua, fangos, biogás, calor y electricidad. Evita que las flechas se crucen. Incluye leyenda y texto editable. No añadas nada que no esté en el texto
+﻿Convierte este texto en un diagrama de flujo en SVG y guárdalo como edar_logrono.svg.
+ Usa tres bandas horizontales: agua, fangos y energía. 
+ Da un color a cada flujo: agua, fangos, biogás, calor y electricidad. 
+ Evita que las flechas se crucen. Incluye leyenda y texto editable. 
+ No añadas nada que no esté en el texto

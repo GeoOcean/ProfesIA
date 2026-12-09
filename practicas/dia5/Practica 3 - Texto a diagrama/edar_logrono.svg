@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1280" viewBox="0 0 2400 1280">
+  <defs>
+    <marker id="arrow-water" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#247BA0"/>
+    </marker>
+    <marker id="arrow-sludge" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8A5A44"/>
+    </marker>
+    <marker id="arrow-biogas" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7651A8"/>
+    </marker>
+    <marker id="arrow-heat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D95D39"/>
+    </marker>
+    <marker id="arrow-electricity" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D49A19"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #263238; }
+      .band-title { font-size: 24px; font-weight: 700; }
+      .node-text { font-size: 18px; text-anchor: middle; }
+      .small-text { font-size: 16px; }
+      .node { fill: #ffffff; stroke: #54636b; stroke-width: 2; rx: 12; }
+      .water-line { fill: none; stroke: #247BA0; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .sludge-line { fill: none; stroke: #8A5A44; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .biogas-line { fill: none; stroke: #7651A8; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .heat-line { fill: none; stroke: #D95D39; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .electricity-line { fill: none; stroke: #D49A19; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect x="20" y="30" width="2360" height="320" rx="18" fill="#F0F8FB" stroke="#C9E1E9" stroke-width="2"/>
+  <rect x="20" y="520" width="2360" height="350" rx="18" fill="#F8F3F0" stroke="#E4D4CB" stroke-width="2"/>
+  <rect x="20" y="930" width="2360" height="320" rx="18" fill="#FBF8EE" stroke="#E9DFC0" stroke-width="2"/>
+
+  <text class="band-title" x="48" y="75">Agua</text>
+  <text class="band-title" x="48" y="565">Fangos</text>
+  <text class="band-title" x="48" y="975">Energía</text>
+
+  <rect class="node" x="40" y="170" width="140" height="100"/>
+  <text class="node-text" x="110" y="212">
+    <tspan x="110">Agua</tspan>
+    <tspan x="110" dy="24">residual</tspan>
+  </text>
+  <rect class="node" x="240" y="170" width="155" height="100"/>
+  <text class="node-text" x="317" y="202">
+    <tspan x="317">Cámara con</tspan>
+    <tspan x="317" dy="24">aliviadero</tspan>
+  </text>
+  <rect class="node" x="470" y="170" width="165" height="100"/>
+  <text class="node-text" x="552" y="212">
+    <tspan x="552">Pretratamiento</tspan>
+  </text>
+  <rect class="node" x="710" y="170" width="170" height="100"/>
+  <text class="node-text" x="795" y="202">
+    <tspan x="795">Decantación</tspan>
+    <tspan x="795" dy="24">primaria</tspan>
+  </text>
+  <rect class="node" x="960" y="170" width="170" height="100"/>
+  <text class="node-text" x="1045" y="202">
+    <tspan x="1045">Reactor</tspan>
+    <tspan x="1045" dy="24">biológico</tspan>
+  </text>
+  <rect class="node" x="1210" y="170" width="190" height="100"/>
+  <text class="node-text" x="1305" y="202">
+    <tspan x="1305">Decantación</tspan>
+    <tspan x="1305" dy="24">secundaria</tspan>
+  </text>
+
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 180 220 H 240"/>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 395 220 H 470"/>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 635 220 H 710"/>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 880 220 H 960"/>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 1130 220 H 1210"/>
+  <path class="water-line" d="M 1400 220 H 1460"/>
+  <circle cx="1460" cy="220" r="6" fill="#247BA0"/>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 1460 220 V 145 H 1570"/>
+  <text class="small-text" x="1580" y="151">Río</text>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 1460 220 V 300 H 1510"/>
+  <rect class="node" x="1510" y="275" width="180" height="55"/>
+  <text class="node-text" x="1600" y="310">Desinfección UV</text>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 1690 302 H 1740"/>
+  <rect class="node" x="1740" y="275" width="170" height="55"/>
+  <text class="node-text" x="1825" y="310">Reutilización</text>
+
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 317 170 V 115 H 440"/>
+  <text class="small-text" x="445" y="121">Exceso de caudal al río</text>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 552 270 V 292"/>
+  <rect class="node" x="460" y="292" width="185" height="54"/>
+  <text class="small-text" text-anchor="middle" x="552" y="314">
+    <tspan x="552">Sólidos retenidos</tspan>
+    <tspan x="552" dy="20">Vertedero</tspan>
+  </text>
+
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 795 270 V 610"/>
+  <text class="small-text" x="810" y="480" fill="#8A5A44">Fangos primarios</text>
+  <rect class="node" x="720" y="610" width="150" height="70"/>
+  <text class="node-text" x="795" y="652">Tamizado</text>
+  <rect class="node" x="900" y="610" width="150" height="70"/>
+  <text class="node-text" x="975" y="652">Espesamiento</text>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 870 645 H 900"/>
+  <rect class="node" x="1080" y="600" width="170" height="150"/>
+  <text class="node-text" x="1165" y="660">
+    <tspan x="1165">Digestión</tspan>
+    <tspan x="1165" dy="24">anaerobia</tspan>
+    <tspan x="1165" dy="25">35 °C</tspan>
+  </text>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1050 645 H 1080"/>
+
+  <rect class="node" x="1450" y="700" width="160" height="70"/>
+  <text class="node-text" x="1530" y="730">
+    <tspan x="1530">Espesamiento</tspan>
+    <tspan x="1530" dy="23">por flotación</tspan>
+  </text>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1305 270 V 500 H 1870 V 735 H 1610"/>
+  <text class="small-text" x="1450" y="490" fill="#8A5A44">Exceso de fangos secundarios</text>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1530 770 V 800 H 1165 V 750"/>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1870 735 H 2250 V 850 H 2100 V 390 H 1065 V 270"/>
+  <text class="small-text" x="1410" y="415" fill="#8A5A44">Parte de los secundarios vuelve al reactor biológico</text>
+
+  <rect class="node" x="1280" y="630" width="120" height="90"/>
+  <text class="node-text" x="1340" y="682">Depósito</text>
+  <rect class="node" x="1440" y="630" width="140" height="90"/>
+  <text class="node-text" x="1510" y="682">Centrífugas</text>
+  <rect class="node" x="1610" y="630" width="130" height="90"/>
+  <text class="node-text" x="1675" y="682">Silos</text>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1250 675 H 1280"/>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1400 675 H 1440"/>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1580 675 H 1610"/>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 1740 675 H 1790"/>
+  <text class="small-text" x="1795" y="681">Uso agrícola</text>
+
+  <path class="biogas-line" marker-end="url(#arrow-biogas)" d="M 1165 600 V 370 H 2300 V 900 H 1035 V 960"/>
+  <text class="small-text" x="1740" y="362" fill="#7651A8">Biogás</text>
+  <rect class="node" x="950" y="960" width="170" height="90"/>
+  <text class="node-text" x="1035" y="1013">Gasómetros</text>
+  <rect class="node" x="1250" y="960" width="150" height="100"/>
+  <text class="node-text" x="1325" y="1000">
+    <tspan x="1325">Motogeneradores</tspan>
+  </text>
+  <path class="biogas-line" marker-end="url(#arrow-biogas)" d="M 1120 1005 H 1250"/>
+  <path class="biogas-line" marker-end="url(#arrow-biogas)" d="M 1180 1005 V 1130 H 1450"/>
+  <rect class="node" x="1450" y="1100" width="150" height="60"/>
+  <text class="node-text" x="1525" y="1137">Antorcha</text>
+  <text class="small-text" x="1188" y="1120" fill="#7651A8">Si hace falta</text>
+
+  <rect class="node" x="1510" y="950" width="180" height="65"/>
+  <text class="node-text" x="1600" y="990">Planta</text>
+  <path class="electricity-line" marker-end="url(#arrow-electricity)" d="M 1400 985 H 1510"/>
+  <text class="small-text" x="1430" y="975" fill="#D49A19">Electricidad</text>
+
+  <path class="heat-line" marker-end="url(#arrow-heat)" d="M 1250 1030 V 1180 H 35 V 450 H 650 V 700 H 1080"/>
+  <text class="small-text" x="720" y="690" fill="#D95D39">Calor</text>
+
+  <text class="small-text" x="50" y="1215" font-weight="700">Leyenda</text>
+  <path class="water-line" marker-end="url(#arrow-water)" d="M 150 1210 H 205"/>
+  <text class="small-text" x="220" y="1216">Agua</text>
+  <path class="sludge-line" marker-end="url(#arrow-sludge)" d="M 330 1210 H 385"/>
+  <text class="small-text" x="400" y="1216">Fangos</text>
+  <path class="biogas-line" marker-end="url(#arrow-biogas)" d="M 535 1210 H 590"/>
+  <text class="small-text" x="605" y="1216">Biogás</text>
+  <path class="heat-line" marker-end="url(#arrow-heat)" d="M 740 1210 H 795"/>
+  <text class="small-text" x="810" y="1216">Calor</text>
+  <path class="electricity-line" marker-end="url(#arrow-electricity)" d="M 930 1210 H 985"/>
+  <text class="small-text" x="1000" y="1216">Electricidad</text>
+</svg>
